@@ -34,7 +34,7 @@ LIVE = ["LivePlatformDownloadTest", "LivePostDownloadTest", "LiveMetaAvailabilit
 LIVE_REPORTS = ["x", "bluesky", "instagram", "tiktok", "facebook", "facebook-video",
                 "facebook-embed", "facebook-legacy", "threads", "threads-audio", "youtube", "youtube-4k",
                 "youtube-vp9", "pinterest", "telegram",
-                "facebook-unavailable", "threads-no-video", "threads-unavailable",
+                "facebook-unavailable", "threads-unavailable",
                 "x-mixed", "x-gif", "instagram-carousel", "bluesky-photo", "pinterest-photo",
                 "tiktok-photo", "threads-photos", "facebook-publisher"]
 SCREENSHOTS = [f"{screen}-{theme}" for screen in ("library", "save", "actions", "settings")

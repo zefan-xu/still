@@ -60,6 +60,12 @@ public class ThreadsEmbedResolverTest {
   }
 
   @Test
+  public void textOnlyEmbedReportsNoMedia() throws Exception {
+    // A valid embed for the requested post with a caption and no media.
+    assertError(embed(""), "no downloadable photo or video");
+  }
+
+  @Test
   public void rejectsUnsafePreviewAndStreamingSources() throws Exception {
     String[] sources = {
       "http://scontent.fbcdn.net/a.mp4",

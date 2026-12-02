@@ -20,7 +20,7 @@ import org.junit.runner.RunWith;
 import org.still.saver.core.FacebookEmbedParser;
 import org.still.saver.core.PublicPageResolver;
 
-/** Opt-in checks that unavailable posts and posts without videos retain accurate public errors. */
+/** Opt-in checks that unavailable public posts retain accurate errors. */
 @RunWith(AndroidJUnit4.class)
 public final class LiveMetaAvailabilityTest {
   @Rule public final TestName testName = new TestName();
@@ -31,14 +31,6 @@ public final class LiveMetaAvailabilityTest {
         "facebook-unavailable",
         "Facebook says",
         "https://www.facebook.com/radiokicksfm/videos/3676516585958356/");
-  }
-
-  @Test
-  public void threadsWithoutVideo() throws Exception {
-    verify(
-        "threads-no-video",
-        "no downloadable photo or video",
-        "https://www.threads.com/@threads/post/DWjTI0cgH5O");
   }
 
   @Test
