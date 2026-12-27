@@ -44,7 +44,7 @@ public final class LivePostDownloadTest {
 
   @Test
   public void xGif() throws Exception {
-    verify("x-gif", "gif", "https://x.com/i/status/1575199173472927762");
+    verify("x-gif", "gif", "https://x.com/i/status/2030000439299592419");
   }
 
   @Test
