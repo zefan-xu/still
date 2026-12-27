@@ -17,7 +17,7 @@ Still 1.2.1, verified on 2026-10-14 with JDK 21, Android SDK 35 and an isolated 
 | --- | --- | --- |
 | X | `x.com/i/status/1841206275088290279` | Video, 1280×720 |
 | X | `x.com/i/status/1623739803874349067` | Video 720×1278 and two photos (1152×2048, 1638×2048) |
-| X | `x.com/i/status/1575199173472927762` | GIF animation (MP4), 498×276 |
+| X | `x.com/i/status/2030000439299592419` | GIF animation (MP4), 1280×720 |
 | Instagram | `instagram.com/reel/Chunk8-jurw/` | Video, 480×854 |
 | Instagram | `instagram.com/p/DePlAyED5AA/` | Carousel of two photos, 1080×1350 |
 | TikTok | `tiktok.com/@hankgreen1/video/7047596209028074758` | Video, 576×1024 |
@@ -38,6 +38,8 @@ Still 1.2.1, verified on 2026-10-14 with JDK 21, Android SDK 35 and an isolated 
 | Telegram | `t.me/europa_press/613` | Public channel video, 848×480 with audio, 61 seconds (2026-10-22) |
 
 Expected failures are also asserted: an unavailable Facebook video, a deleted Threads post and a text-only Threads post each report a specific, plain message.
+
+The original X GIF sample (`x.com/i/status/1575199173472927762`) is marked sensitive. From 2026-12-14 the weekly live check could no longer resolve it: FxTwitter returned not found, and the extractor fallback reported that the tweet had no video. The live GIF probe now uses the public NASA GIF post above. That file is still an X GIF MP4 whose composition-offset box has non-zero reserved flags.
 
 ## Findings fixed during verification
 
